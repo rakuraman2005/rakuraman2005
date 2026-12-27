@@ -15,7 +15,7 @@ form
     padding: 25px 25px 30px;
     border-radius: 8px;
     box-shadow: 0 0 500px rgba(255,255,255,.2);
-    color: red;
+    color: #fff;
 }
 
 form .Input-box
@@ -60,6 +60,7 @@ form button
 {
     width: 50px;
     height: 50px;
+    margin-right: 100px;
     cursor: pointer;
 }
 
@@ -74,8 +75,8 @@ form button:hover
 {
     display: flex;
     justify-content: space-around;
-    width: 100%;
     margin: 40px 0;
+    width: 100%;
 }
 
 .contact-success-icon

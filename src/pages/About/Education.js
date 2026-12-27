@@ -6,7 +6,7 @@ const Education = () => {
       institution: "Sri Krishna College of Engineering and Technology, Coimbatore",
       degree: "Bachelor of Engineering in Electronics and Communication",
       year: "2022 - 2026",
-      grade: "8.00 CGPA",
+      grade: "8.06 CGPA",
     },
     {
       institution: "Sri Ragavendra Matricultion Higher Secondary School, Salem",
@@ -79,6 +79,7 @@ const styles = {
   grade: {
     color: '#fff',
     backgroundColor: 'transparent',
+    fontSize: '14px',
   }
 };
 

@@ -16,10 +16,10 @@ const Project = () => {
       source: "#"
     },
     {
-      title: "AI Wearable Safety Device",
-      description: "Women safety wearable with health monitoring & AI alert system.",
-      image: "./project-images/skills.png",
-      source: "#"
+      title: "Habit Tracker",
+      description: "The best habit tracker app to track your daily habits and achieve your goals.",
+      image: "./project-images/habit-tracker.png",
+      source: "https:rakuraman2005.github.io/habit-tracker"
     },
     {
       title: "AI Wearable Safety Device",

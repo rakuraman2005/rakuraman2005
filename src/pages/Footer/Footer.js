@@ -6,8 +6,8 @@ const Footer = () => {
     <div>
         <hr></hr>
         <center>
-        <p>made with &#x1F496; by Rakuraman.</p>
-        <p> &copy; 2025 All rights reserved.</p>
+        <p>Created with &#x1F496; by Rakuraman</p>
+    
         </center>        
     </div>
     </>
